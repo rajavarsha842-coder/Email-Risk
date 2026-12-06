@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Email Risk Analyzer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="art-panel" aria-label="Suspicious email illustration">
+        <svg class="illustration" viewBox="0 0 590 580" role="img" aria-label="Email blocked illustration">
+          <rect width="590" height="580" rx="28" fill="#fff2ce"/>
+          <path d="M48 0H590V580H0V48C0 21.5 21.5 0 48 0Z" fill="#fff2ce"/>
+          <path d="M-10 34C18 100 64 112 122 119L122 0H48C19 0 2 13-10 34Z" fill="#99e1d0"/>
+          <path d="M105 0C119 52 115 94 120 119H290L259 0Z" fill="#ffe48f"/>
+          <path d="M590 0H390L407 89H590Z" fill="#e1f0f2"/>
+          <path d="M590 0H548L571 92H590Z" fill="#d8ebef"/>
+          <circle cx="348" cy="85" r="28" fill="#9de6d7" stroke="#0b1339" stroke-width="7"/>
+          <circle cx="348" cy="85" r="8" fill="#0b1339"/>
+          <path d="M348 113V194" stroke="#0b1339" stroke-width="8"/>
+          <path d="M348 29V55" stroke="#0b1339" stroke-width="8"/>
+          <circle cx="503" cy="59" r="9" fill="#0b1339"/>
+          <rect x="471" y="52" width="41" height="25" rx="3" fill="#fff2a9" stroke="#0b1339" stroke-width="5"/>
+          <path d="M131 48H158M145 34V62" stroke="#0b1339" stroke-width="5" stroke-linecap="square"/>
+          <rect x="217" y="57" width="25" height="25" rx="3" fill="#ffdf52" stroke="#0b1339" stroke-width="5"/>
+
+          <rect x="21" y="100" width="480" height="368" rx="22" fill="#fff" stroke="#0b1339" stroke-width="7"/>
+          <path d="M21 144H501V120C501 109 492 100 481 100H41C30 100 21 109 21 120Z" fill="#76bee7" stroke="#0b1339" stroke-width="7"/>
+          <circle cx="57" cy="123" r="8" fill="#f5a7be" stroke="#0b1339" stroke-width="3"/>
+          <circle cx="87" cy="123" r="8" fill="#ffe36d" stroke="#0b1339" stroke-width="3"/>
+          <circle cx="117" cy="123" r="8" fill="#7bcda9" stroke="#0b1339" stroke-width="3"/>
+          <text x="198" y="129" fill="#0b1339" font-family="DM Sans, sans-serif" font-size="12" font-weight="700">NEW EMAIL</text>
+          <text x="46" y="178" fill="#0b1339" font-family="DM Sans, sans-serif" font-size="11" font-weight="700">FROM:</text>
+          <rect x="45" y="186" width="157" height="28" rx="7" fill="#ffe0ec" stroke="#c36a85" stroke-width="2"/>
+          <text x="56" y="205" fill="#0b1339" font-family="DM Sans, sans-serif" font-size="11" font-weight="700">admin@secure-login.com</text>
+          <text x="46" y="241" fill="#0b1339" font-family="DM Sans, sans-serif" font-size="11" font-weight="700">SUBJECT:</text>
+          <text x="46" y="262" fill="#0b1339" font-family="DM Sans, sans-serif" font-size="12" font-weight="700">Urgent: Verify Your Account</text>
+          <rect x="46" y="292" width="196" height="9" rx="4.5" fill="#aeb1c3"/>
+          <rect x="46" y="312" width="216" height="9" rx="4.5" fill="#aeb1c3"/>
+          <rect x="46" y="332" width="202" height="9" rx="4.5" fill="#aeb1c3"/>
+          <rect x="46" y="352" width="140" height="9" rx="4.5" fill="#aeb1c3"/>
+          <rect x="46" y="398" width="134" height="43" rx="9" fill="#f29ab9" stroke="#0b1339" stroke-width="4"/>
+          <text x="65" y="425" fill="#0b1339" font-family="DM Sans, sans-serif" font-size="15" font-weight="800">CLICK HERE</text>
+
+          <g transform="rotate(13 290 300)">
+            <rect x="238" y="208" width="138" height="98" rx="12" fill="#ffdc51" stroke="#0b1339" stroke-width="7"/>
+            <path d="M238 220L307 264L376 220" fill="#fff0a8" stroke="#0b1339" stroke-width="7" stroke-linejoin="round"/>
+          </g>
+          <path d="M287 216L296 197" stroke="#0b1339" stroke-width="7" stroke-linecap="round"/>
+          <circle cx="300" cy="191" r="5" fill="#0b1339"/>
+
+          <circle cx="427" cy="191" r="32" fill="#f7afc6" stroke="#0b1339" stroke-width="6"/>
+          <text x="427" y="204" text-anchor="middle" fill="#0b1339" font-family="DM Sans, sans-serif" font-size="42" font-weight="800">!</text>
+          <path d="M444 235L464 225M456 249L474 244M421 239L408 224" stroke="#0b1339" stroke-width="6" stroke-linecap="round"/>
+
+          <path d="M348 305L348 441C348 505 411 538 411 538C411 538 530 503 530 425V305C469 307 411 281 411 281C411 281 387 302 348 305Z" fill="#f9fbfb" stroke="#0b1339" stroke-width="7" stroke-linejoin="round"/>
+          <path d="M374 326V420C374 472 411 506 411 506C411 506 504 474 504 416V326C456 326 411 301 411 301C411 301 391 319 374 326Z" fill="#a7e0c5" stroke="#0b1339" stroke-width="6"/>
+          <path d="M385 416L420 451L486 385" fill="none" stroke="#0b1339" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M383 414L419 449L484 383" fill="none" stroke="#9de1cf" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+
+          <circle cx="587" cy="202" r="18" fill="#f2a2be" stroke="#0b1339" stroke-width="5"/>
+          <text x="587" y="212" text-anchor="middle" fill="#0b1339" font-family="DM Sans, sans-serif" font-size="34" font-weight="800">!</text>
+
+          <rect x="0" y="450" width="354" height="67" rx="0" fill="#f7cadd"/>
+          <path d="M0 450H336C348 450 358 460 358 472V517H0Z" fill="#f5aac7" stroke="#0b1339" stroke-width="7"/>
+          <path d="M72 470L62 495H82Z" fill="#ffe052" stroke="#0b1339" stroke-width="4" stroke-linejoin="round"/>
+          <text x="72" y="492" text-anchor="middle" fill="#0b1339" font-family="DM Sans, sans-serif" font-size="22" font-weight="900">!</text>
+          <text x="100" y="481" fill="#0b1339" font-family="DM Sans, sans-serif" font-size="16" font-weight="800">SUSPICIOUS EMAIL BLOCKED</text>
+          <text x="100" y="503" fill="#0b1339" font-family="DM Sans, sans-serif" font-size="12" font-weight="600">This email may be a phishing attempt</text>
+          <rect x="251" y="491" width="280" height="70" rx="17" fill="#fff" stroke="#d5d4da" stroke-width="2"/>
+          <rect x="267" y="506" width="22" height="22" rx="3" fill="#71bfe3"/>
+          <rect x="273" y="512" width="10" height="10" rx="1" fill="#fff"/>
+          <text x="310" y="524" fill="#0b1339" font-family="DM Sans, sans-serif" font-size="16" font-weight="800">WATCH TUTORIAL</text>
+        </svg>
+      </section>
+
+      <section class="content-panel">
+        <div class="copy">
+          <h1>Email Risk Analyzer</h1>
+          <p>Build a program that scans email content and identifies potentially unsafe messages. The system should detect suspicious patterns such as urgent requests, unknown links, or sensitive data prompts, and flag them accordingly.</p>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="task-meta">
+          <span>ID: task3</span>
+        </div>
+
+        <div class="submission-box">
+          <div class="status"><span class="status-dot"></span><strong>NOT SUBMITTED</strong></div>
+          <form id="submission-form" class="submission-form">
+            <input id="submission-link" type="url" placeholder="GitHub link or a video link" aria-label="Submission link" required />
+            <button type="submit">SUBMIT</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
